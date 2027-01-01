@@ -10,6 +10,7 @@ using Jellyfin.Plugin.Danmu.Scrapers.Mgtv;
 using Jellyfin.Plugin.Danmu.Scrapers.Tencent;
 using Jellyfin.Plugin.Danmu.Scrapers.Youku;
 using Jellyfin.Plugin.Danmu.Scrapers.Renren;
+using Jellyfin.Plugin.Danmu.Scrapers.Niconico;
 using MediaBrowser.Controller.Entities;
 using MediaBrowser.Model.Entities;
 
@@ -32,6 +33,7 @@ public static class DanmuProviderId
         [Tencent.ScraperProviderId] = "tencent",
         [Youku.ScraperProviderId] = "youku",
         [Renren.ScraperProviderId] = "renren",
+        [Niconico.ScraperProviderId] = "niconico",
     };
 
     private static readonly IReadOnlyDictionary<string, string> PrefixToScraperProviderIdMap = ScraperProviderIdToPrefixMap
